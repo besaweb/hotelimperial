@@ -55,7 +55,7 @@ en: {
   "gal.eyebrow":"Gallery","gal.h2":"Hotel Imperial, in pictures",
 
   "rev.eyebrow":"Guest reviews","rev.h2":"What guests say",
-  "rev.p":"Rated 4.1 on Google and 7.9 on Booking.com. A few recent comments from guests who stayed with us.",
+  "rev.p":"A few recent comments from guests who stayed with us.",
   "rev.card1.text":"\"We stayed two days and loved it. The room was very clean, the hotel is near the beach and the breakfast was delicious. The owners were very friendly — we would like to come again.\"",
   "rev.card1.author":"Alket — Booking.com",
   "rev.card2.text":"\"Clean hotel and the service is great, close to the beach and the pool is available. Completely new furniture — highly recommend.\"",
@@ -165,7 +165,7 @@ al: {
   "gal.eyebrow":"Galeria","gal.h2":"Hotel Imperial, në foto",
 
   "rev.eyebrow":"Vlerësime nga mysafirët","rev.h2":"Çfarë thonë mysafirët",
-  "rev.p":"Vlerësuar me 4.1 në Google dhe 7.9 në Booking.com. Disa komente të fundit nga mysafirë që qëndruan tek ne.",
+  "rev.p":"Disa komente të fundit nga mysafirë që qëndruan tek ne.",
   "rev.card1.text":"\"Qëndruam dy ditë dhe na pëlqeu shumë. Dhoma ishte shumë e pastër, hoteli është pranë plazhit dhe mëngjesi ishte i shijshëm. Pronarët ishin shumë të sjellshëm — do të donim të vinim përsëri.\"",
   "rev.card1.author":"Alket — Booking.com",
   "rev.card2.text":"\"Hotel i pastër dhe shërbimi është i shkëlqyer, pranë plazhit dhe me pishinë në dispozicion. Mobilje krejt të reja — e rekomandoj shumë.\"",
